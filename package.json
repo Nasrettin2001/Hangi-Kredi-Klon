@@ -1,0 +1,38 @@
+{
+  "name": "hangikredi-web-page",
+  "version": "1.0.0",
+  "description": "HangiKredi.com benzeri kredi hesaplama ve karşılaştırma web uygulaması",
+  "main": "index.js",
+  "scripts": {
+    "start": "echo 'Lütfen frontend veya backend klasörüne gidin ve ilgili komutu çalıştırın'",
+    "frontend": "cd frontend && npm start",
+    "backend": "cd backend/HangiKrediAPI && dotnet run",
+    "install-all": "cd frontend && npm install && cd ../backend/HangiKrediAPI && dotnet restore",
+    "build": "cd frontend && npm run build",
+    "test": "echo 'Test komutları burada tanımlanabilir'"
+  },
+  "keywords": [
+    "kredi",
+    "hesaplama",
+    "react",
+    "typescript",
+    "dotnet",
+    "api",
+    "hangikredi"
+  ],
+  "author": "Developer",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/username/hangikredi-web-page.git"
+  },
+  "bugs": {
+    "url": "https://github.com/username/hangikredi-web-page/issues"
+  },
+  "homepage": "https://github.com/username/hangikredi-web-page#readme",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  }
+}
+

@@ -1,0 +1,466 @@
+{
+  "openapi": "3.0.4",
+  "info": {
+    "title": "HangiKrediAPI",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/Kredi": {
+      "get": {
+        "tags": [
+          "Kredi"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Kredi"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Kredi"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Kredi"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Kredi"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Kredi"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Kredi"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Kredi"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Kredi"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Kredi"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Kredi"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Kredi/{id}": {
+      "get": {
+        "tags": [
+          "Kredi"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/Kredi"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Kredi"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Kredi"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Kredi"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Kredi"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Kredi"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Kredi"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Kredi"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Kredi/hesapla": {
+      "post": {
+        "tags": [
+          "Kredi"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/KrediHesaplamaDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/KrediHesaplamaDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/KrediHesaplamaDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/KrediHesaplamaSonucDto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/KrediHesaplamaSonucDto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/KrediHesaplamaSonucDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Kredi/sorgula": {
+      "post": {
+        "tags": [
+          "Kredi"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/KrediSorgulamaDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/KrediSorgulamaDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/KrediSorgulamaDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Kredi"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Kredi"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/Kredi"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Kredi": {
+        "required": [
+          "bankaAdi",
+          "faizOrani",
+          "krediTuru",
+          "maksimumTutar",
+          "maksimumVade",
+          "minimumTutar",
+          "minimumVade"
+        ],
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "bankaAdi": {
+            "maxLength": 100,
+            "minLength": 0,
+            "type": "string"
+          },
+          "krediTuru": {
+            "maxLength": 100,
+            "minLength": 0,
+            "type": "string"
+          },
+          "faizOrani": {
+            "type": "number",
+            "format": "double"
+          },
+          "minimumTutar": {
+            "type": "number",
+            "format": "double"
+          },
+          "maksimumTutar": {
+            "type": "number",
+            "format": "double"
+          },
+          "minimumVade": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "maksimumVade": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "aciklama": {
+            "type": "string",
+            "nullable": true
+          },
+          "aktif": {
+            "type": "boolean"
+          },
+          "olusturmaTarihi": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      },
+      "KrediHesaplamaDto": {
+        "type": "object",
+        "properties": {
+          "tutar": {
+            "type": "number",
+            "format": "double"
+          },
+          "vade": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "krediTuru": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "KrediHesaplamaSonucDto": {
+        "type": "object",
+        "properties": {
+          "krediId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "bankaAdi": {
+            "type": "string",
+            "nullable": true
+          },
+          "krediTuru": {
+            "type": "string",
+            "nullable": true
+          },
+          "faizOrani": {
+            "type": "number",
+            "format": "double"
+          },
+          "aylikTaksit": {
+            "type": "number",
+            "format": "double"
+          },
+          "toplamGeriOdeme": {
+            "type": "number",
+            "format": "double"
+          },
+          "toplamFaiz": {
+            "type": "number",
+            "format": "double"
+          },
+          "vade": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "tutar": {
+            "type": "number",
+            "format": "double"
+          }
+        },
+        "additionalProperties": false
+      },
+      "KrediSorgulamaDto": {
+        "type": "object",
+        "properties": {
+          "minTutar": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "maxTutar": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "minVade": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "maxVade": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "krediTuru": {
+            "type": "string",
+            "nullable": true
+          },
+          "bankaAdi": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}
