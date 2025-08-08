@@ -1,0 +1,261 @@
+/* Kredi Karşılaştırma Styles */
+.kredi-karsilastirma {
+  margin-top: 0;
+  padding: 2rem 0;
+}
+
+.karsilastirma-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.karsilastirma-header {
+  background: linear-gradient(135deg, #0ea5e9 0%, #1e40af 100%);
+  color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.karsilastirma-header h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.karsilastirma-header p {
+  opacity: 0.9;
+  font-size: 1.1rem;
+}
+
+.karsilastirma-table {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  margin-bottom: 2rem;
+}
+
+.table-header {
+  background: #f8fafc;
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.table-header h3 {
+  color: #1e293b;
+  font-size: 1.3rem;
+  margin: 0;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th {
+  background: #f8fafc;
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: #374151;
+  border-bottom: 2px solid #e5e7eb;
+  position: relative;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+th:hover {
+  background: #f1f5f9;
+}
+
+th.sortable {
+  cursor: pointer;
+}
+
+th.sortable::after {
+  content: "↕";
+  position: absolute;
+  right: 8px;
+  color: #9ca3af;
+  font-size: 0.8rem;
+}
+
+th.sort-asc::after {
+  content: "↑";
+  color: #f97316;
+}
+
+th.sort-desc::after {
+  content: "↓";
+  color: #f97316;
+}
+
+td {
+  padding: 1rem;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: middle;
+}
+
+tr:hover {
+  background: #f8fafc;
+}
+
+.banka-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.banka-logo {
+  width: 40px;
+  height: 40px;
+  background: #f97316;
+  color: white;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.banka-detay h4 {
+  color: #1e293b;
+  font-size: 1rem;
+  margin: 0 0 4px 0;
+  font-weight: 600;
+}
+
+.banka-detay p {
+  color: #64748b;
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-top: 8px;
+  margin-right: 6px;
+}
+
+.badge-en-uygun {
+  background: #10b981;
+  color: white;
+}
+
+.badge-en-dusuk-faiz {
+  background: #f97316;
+  color: white;
+}
+
+.faiz-orani {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #f97316;
+}
+
+.tutar {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.tutar-kucuk {
+  font-size: 0.85rem;
+  color: #64748b;
+  margin-top: 2px;
+}
+
+.basvur-btn {
+  background: #f97316;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  display: inline-block;
+  border: none;
+  cursor: pointer;
+}
+
+.basvur-btn:hover {
+  background: #ea580c;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(249, 115, 22, 0.3);
+}
+
+.bos-karsilastirma {
+  text-align: center;
+  padding: 3rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.bos-karsilastirma p {
+  color: #64748b;
+  font-size: 1.1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .kredi-karsilastirma {
+    margin-top: 0;
+    padding: 1rem 0;
+  }
+
+  .karsilastirma-header {
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .karsilastirma-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .table-header {
+    padding: 1rem;
+  }
+
+  .table-header h3 {
+    font-size: 1.1rem;
+  }
+
+  th,
+  td {
+    padding: 0.75rem;
+    font-size: 0.9rem;
+  }
+
+  .banka-info {
+    gap: 8px;
+  }
+
+  .banka-logo {
+    width: 32px;
+    height: 32px;
+    font-size: 0.9rem;
+  }
+
+  .faiz-orani {
+    font-size: 1rem;
+  }
+
+  .tutar {
+    font-size: 1rem;
+  }
+}

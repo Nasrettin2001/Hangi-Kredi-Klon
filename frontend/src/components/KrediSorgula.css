@@ -1,0 +1,361 @@
+/* Global Styles */
+.kredi-sorgula {
+  padding: 120px 0 80px;
+  background: #f8fafc;
+  min-height: 100vh;
+  margin-top: 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header Styles */
+.sorgula-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  animation: fadeInDown 0.8s ease-out;
+}
+
+.sorgula-header h1 {
+  font-size: 2.5rem;
+  color: #1e293b;
+  margin-bottom: 1rem;
+}
+
+.sorgula-header p {
+  font-size: 1.1rem;
+  color: #64748b;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Form Styles */
+.sorgula-form {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  margin-bottom: 3rem;
+  animation: slideInUp 0.8s ease-out;
+}
+
+.filtreler-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.filtre-grup {
+  display: flex;
+  flex-direction: column;
+}
+
+.filtre-grup label {
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.filtre-grup input,
+.filtre-grup select {
+  padding: 10px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  transition: border-color 0.3s ease;
+}
+
+.filtre-grup input:focus,
+.filtre-grup select:focus {
+  outline: none;
+  border-color: #f97316;
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.1);
+}
+
+.filtre-butonlar {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.sorgula-btn {
+  padding: 12px 2rem;
+  background: #f97316;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 120px;
+}
+
+.sorgula-btn:hover:not(:disabled) {
+  background: #ea580c;
+  transform: translateY(-2px);
+}
+
+.sorgula-btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.temizle-btn {
+  padding: 12px 2rem;
+  background: #6b7280;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 120px;
+}
+
+.temizle-btn:hover {
+  background: #4b5563;
+  transform: translateY(-2px);
+}
+
+/* Results Info */
+.sonuclar-bilgi {
+  text-align: center;
+  margin-bottom: 2rem;
+  animation: fadeIn 0.8s ease-out;
+}
+
+.sonuclar-bilgi h3 {
+  color: #1e293b;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.sonuclar-bilgi p {
+  color: #64748b;
+  font-size: 1rem;
+}
+
+/* Results Grid */
+.sonuclar-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 1.5rem;
+  animation: fadeIn 0.8s ease-out;
+}
+
+.sonuc-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sonuc-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.kredi-baslik {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.kredi-baslik h4 {
+  color: #1e293b;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.kredi-tur {
+  background: #e0e7ff;
+  color: #3730a3;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.kredi-detaylar {
+  margin-bottom: 1.5rem;
+}
+
+.detay-satir {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #f8fafc;
+}
+
+.detay-satir:last-child {
+  border-bottom: none;
+}
+
+.detay-satir .label {
+  color: #64748b;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.detay-satir .value {
+  color: #1e293b;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.detay-satir .value.faiz {
+  color: #f97316;
+  font-size: 1rem;
+}
+
+.detay-satir .value.faiz-toplam {
+  color: #dc2626;
+}
+
+.detay-link {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  background: #f97316;
+  color: white;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.detay-link:hover {
+  background: #ea580c;
+  transform: translateY(-2px);
+}
+
+/* Empty Results */
+.bos-sonuc {
+  text-align: center;
+  padding: 3rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  animation: fadeIn 0.8s ease-out;
+}
+
+.bos-sonuc p {
+  color: #64748b;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.bos-sonuc p:last-child {
+  margin-bottom: 0;
+  font-size: 1rem;
+  color: #9ca3af;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .kredi-sorgula {
+    padding: 100px 0 60px;
+    margin-top: 0;
+  }
+
+  .sorgula-header h1 {
+    font-size: 2rem;
+  }
+
+  .sorgula-form {
+    padding: 1.5rem;
+  }
+
+  .filtreler-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .filtre-butonlar {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .sorgula-btn,
+  .temizle-btn {
+    width: 100%;
+    max-width: 200px;
+  }
+
+  .sonuclar-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .kredi-baslik {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .sorgula-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .sorgula-form {
+    padding: 1rem;
+  }
+
+  .sonuc-card {
+    padding: 1rem;
+  }
+
+  .detay-satir {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+}
